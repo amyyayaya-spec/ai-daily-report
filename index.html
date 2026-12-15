@@ -18,8 +18,9 @@ a{color:#0b5fff;word-break:break-all}
 </head>
 <body>
 <h1>AI 基礎設施日報</h1>
-<p class="header-note">匯出日期：2026-12-15。共 210 班報告全文（2026-10-05 至最新班），另標示 2026-10-19 午報缺班。事實與分析分段：重點摘要與公司動態只寫可查證事實並附來源，推論與觀點放在產業觀察與分析。本頁不含任何個人資訊（郵箱地址已移除）。</p>
+<p class="header-note">匯出日期：2026-12-15。共 211 班報告全文（2026-10-05 至最新班），另標示 2026-10-19 午報缺班。事實與分析分段：重點摘要與公司動態只寫可查證事實並附來源，推論與觀點放在產業觀察與分析。本頁不含任何個人資訊（郵箱地址已移除）。</p>
 <ul class="index">
+<li><a href="#2026-12-15-morning">2026-12-15（早報）</a></li>
 <li><a href="#2026-12-14-evening">2026-12-14（晚報）</a></li>
 <li><a href="#2026-12-14-afternoon">2026-12-14（午報）</a></li>
 <li><a href="#2026-12-14-morning">2026-12-14（早報）</a></li>
@@ -231,6 +232,125 @@ a{color:#0b5fff;word-break:break-all}
 <li><a href="#2026-10-06-morning">2026-10-06（早報）</a></li>
 <li><a href="#2026-10-05-morning">2026-10-05（早報）</a></li>
 </ul>
+<section class="edition" id="2026-12-15-morning">
+<h2>2026-12-15（早報）</h2>
+<div class="body">2026-12-15（早報）
+
+2026-12-15（早報）
+
+搜尋窗口：2026-12-14 23:30 PST 至 2026-12-15 07:30 PST，並補入 12 月 14 日下午至盤後浮現、前班（晚報）未收錄且經查證的事項（Cloudflare 大型 CPU 合約、Oracle 盤後債務與現金流細節、AMD 目標價調整）。本班主軸是信用與管制同時收緊：NVIDIA 一邊暫停對中國出貨合規晶片，一邊被報導給予 Amazon、Meta 異常長的付款期限；Cloudflare 則以 86 億美元 CPU 合約證明代理型工作負載的瓶頸正從 GPU 外溢到 CPU 與邊緣運算。
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+一、本時段重點摘要
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+1. NVIDIA 暫停對中國出貨四款合規 AI 晶片，並取消 RTX Pro 5500 12 月小量出貨。Reuters 12 月 15 日引述兩名知情人士報導，暫停涵蓋 L20、RTX Pro 5000 與 RTX Pro 6000D 等四款符合美國出口管制的產品，知情人士未說明原因與暫停期間；原訂 12 月小量出貨的新款 RTX Pro 5500 已取消，該產品原預期 2027 年第一季開始商業交付。彙整報導另稱字節跳動、阿里巴巴與騰訊此前訂購逾 300 萬張 RTX Pro 5500、總值逾 350 億美元，該訂單金額未經 NVIDIA 證實。NVIDIA 截至 2026 年 10 月 25 日一季來自中國與香港總部客戶的營收為 110.5 億美元，較去年同期 29.7 億美元大增。
+來源：<a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/">https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/</a>
+來源：<a href="https://jadid.dev/digests/ai-news-2026-12-15/">https://jadid.dev/digests/ai-news-2026-12-15/</a>
+
+2. NVIDIA 被報導給予 Amazon 最長 364 天、Meta 90 天的晶片付款期限。Financial Times 引述多名知情人士報導，NVIDIA 給予 Amazon 最長一年（364 天）支付數百億美元最先進 GPU 的期限，Meta 另有一筆 90 天期限的交易；NVIDIA 申報文件稱標準條款為交付後不久付款，三家公司均未置評。報導稱相關銷售仍認列為 2026 年營收，NVIDIA 應收帳款逾倍增、應收帳款週轉天數由 1 月底 51 天升至 10 月底 64 天，7 月申報文件新增允許大型資料中心投資級客戶 90 天至一年期限的條款。總金額、利率與折扣條款未揭露。
+來源：<a href="https://dealroom.co/news/other-tk6lo9-nvidia-gives-amazon-buy-now-pay-later-deal-on-chips/">https://dealroom.co/news/other-tk6lo9-nvidia-gives-amazon-buy-now-pay-later-deal-on-chips/</a>
+
+3. Cloudflare 與一家未具名美國 AI 公司簽訂七年逾 86 億美元合約，其中 79 億美元為 CPU 運算基礎設施。Cloudflare 12 月 14 日宣布，合約另含逾 7.5 億美元雲端服務資金池承諾，年均合約價值逾 12 億美元；預計 2027 年第二季末交付約 45% CPU 產能、2027 年底全數部署，增量資本支出約 23 億美元，約半數在 2026 年第四季投入。公司未具名客戶，僅表示為美國領先 AI 公司；執行長在投資人電話會稱客戶為已使用其 Workers 平台的前沿 AI 實驗室。Cloudflare 同步上修第四季營收目標至 8.75 億至 8.76 億美元。
+來源：<a href="https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/">https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/</a>
+來源：<a href="https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company">https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company</a>
+
+4. Oracle 盤後漲幅收斂，債務與租賃負債規模成為焦點。Oracle 股價 12 月 14 日盤後一度漲 3%、其後收斂至約 0.6%；截至 11 月 30 日應付票據與其他借款約 1,350 億美元，營運租賃負債另加 378 億美元。財務長 Hilary Maxson 表示本季自由現金流負 244 億美元主因是缺乏第一季逾 110 億美元的大額預付款、加上資料中心交付加速的支出提前，預期第三、四季資本支出較輕，全年維持 900 億至 950 億美元，下半財年自由現金流約負 50 億美元。Oracle 本季籌資 200 億美元，股權與高級票據各半；客戶預付款 400 億美元、客戶自備硬體 450 億美元與供應商融資 250 億美元合計將遞延約 1,100 億美元前期支出，另有可選的 157 億美元供應商融資額度。OCI 營收年增 146% 至 100 億美元、季內新簽 420 億美元合約等頭條數字前班已刊，本條為盤後新增細節。
+來源：<a href="https://www.tradingview.com/news/stocktwits:9d8cdb101094b:0-orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/">https://www.tradingview.com/news/stocktwits:9d8cdb101094b:0-orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/</a>
+來源：<a href="https://www.zacks.com/stock/news/3045617/orcl-q2-earnings-call-puts-ai-funding-and-delivery-in-focus">https://www.zacks.com/stock/news/3045617/orcl-q2-earnings-call-puts-ai-funding-and-delivery-in-focus</a>
+
+5. 美國背後供電（BSPDN）出口管制 12 月 15 日生效，EDA 軟體與製程配方須取得全球授權。彙整報導引述 Federal Register 指出，美國工業與安全局（BIS）臨時最終規則 12 月 15 日發布並同日生效，新增出口管制分類 3D007（開發 BSPDN 結構晶片的 EDA 軟體）與 3E005（開發或生產此類晶片的技術，含製程配方），授權要求適用全球、無國家豁免；晶片本身不受管制，僅因使用 BSPDN 不會阻擋銷售。已裝船貨物有至 2027 年 1 月 14 日的保留條款。同篇引述 IDC 12 月 10 日預測，2027 年全球半導體市場成長 65% 至 2.9 兆美元，其中記憶體約 2.05 兆美元、占約七成。
+來源：<a href="https://www.vlsi.kr/en/daily-silicon-2026-12-15-en/">https://www.vlsi.kr/en/daily-silicon-2026-12-15-en/</a>
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+二、公司動態
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+台積電（TSMC）
+- A14 細節補充：台積電 12 月 14 日在舊金山 IEDM 揭露 1.4 奈米 A14 完整技術規格，目標 2028 年量產；A14 採用第二代閘極全環奈米片電晶體與 NanoFlex Pro 標準單元架構，高密度六電晶體 SRAM 位元單元縮小至 0.017 平方微米以下，較 2 奈米 N2 同功耗速度提升 10% 至 15%、同速度功耗降低 25% 至 30%、邏輯密度提升逾 20%。A14 設計套件 0.9 版已於 11 月 24 日達客戶可用狀態，1.0 版客戶 tape-out 預計 2027 年底開始；技術論文未說明 2028 年首批是否採用背後供電。A14 規格與 2028 年量產時程 12 月 14 日早報已刊，本條新增 NanoFlex Pro、設計套件與 tape-out 時程。
+來源：<a href="https://eastasiabrief.com/semiconductors/tsmc-targets-2028-volume-production-1-4nm-a14-node-2339">https://eastasiabrief.com/semiconductors/tsmc-targets-2028-volume-production-1-4nm-a14-node-2339</a>
+來源：<a href="https://chipdispatch.com/articles/tsmc-sets-a14-targets-1015-speed-2530-lower-power">https://chipdispatch.com/articles/tsmc-sets-a14-targets-1015-speed-2530-lower-power</a>
+- 記憶體頻寬路線圖的 CoWoS 時程補充：現行 CoWoS 系統級封裝中介層最高 5.5 倍光罩、可容納最高 12 組 HBM3E 或 HBM4；2027 年規劃 9.5 倍光罩，2028 年 14 倍光罩可容納 20 組 HBM5 與 20 個 3D 堆疊運算單元，2029 年逾 14 倍光罩（逾 12,000 平方毫米）容納 24 組 HBM5E 與 24 個 SoIC 堆疊單元。2029 年 HBM 總頻寬提升 34 倍、3D SRAM 830 倍等目標晚報已刊。
+來源：<a href="https://dataconomy.com/2026/12/15/tsmc-targets-830-fold-ai-memory-bandwidth-leap-by-2029/">https://dataconomy.com/2026/12/15/tsmc-targets-830-fold-ai-memory-bandwidth-leap-by-2029/</a>
+
+Broadcom
+- 客製 XPU 客戶數由 2024 財年 1 家增至 2026 財年 3 家量產。執行長 Hock Tan 在財報電話會表示，2024 年為 1 家前沿模型客戶量產 1 款 XPU，2025 年 2 家客戶 2 款，2026 財年 3 家客戶 3 款，XPU 營收三年成長 5 倍；Broadcom 第四季 AI 半導體營收 223 億美元年增 245%、全年 AI 營收 580 億美元，2027 財年 AI 營收展望上修至 1,250 億美元，前班已刊。Broadcom 股價 12 月 14 日收跌 0.76% 至 348.12 美元。
+來源：<a href="https://www.fool.com/investing/2026/12/15/broadcom-has-just-piled-more-misery-on-nvidia-stock-investors/">https://www.fool.com/investing/2026/12/15/broadcom-has-just-piled-more-misery-on-nvidia-stock-investors/</a>
+
+OpenAI
+- 本班搜尋未見 OpenAI 新增資本支出、算力合約或 API 定價公告。Cloudflare 86 億美元合約客戶未具名，公司僅稱美國領先 AI 公司、前沿 AI 實驗室且已使用 Workers 平台，不得逕行認定為 OpenAI，見重點摘要第 3 條。產品面一句帶過：OpenAI 12 月 14 日推出 macOS 語音操作介面 Skydive，晚報已刊。
+來源：<a href="https://www.ainextia.com/insights/ai-news-2026-12-15-desktop-agents-driverless-freight-code-proofs/">https://www.ainextia.com/insights/ai-news-2026-12-15-desktop-agents-driverless-freight-code-proofs/</a>
+
+Anthropic
+- 12 月 15 日為 Anthropic 上市後首批鎖定期屆滿，最高 3.03 億股可售；12 月 21 日開盤前納入 Nasdaq-100（Fast Entry 規則）前班已刊。彙整資料顯示後續解鎖為 2027 年 1 月 5 日再最高 3.03 億股、1 月 19 日與 2 月 2 日各約 3.53 億股。本班搜尋未見 Anthropic 新增 API 定價調整；其 9 月與 Akamai 簽訂 116 億美元 AI 運算合約被引為 Cloudflare 交易的先例。
+來源：<a href="https://jadid.dev/digests/ai-news-2026-12-15/">https://jadid.dev/digests/ai-news-2026-12-15/</a>
+來源：<a href="https://www.investors.com/news/technology/cloudflare-stock/">https://www.investors.com/news/technology/cloudflare-stock/</a>
+
+Google
+- 12 月 15 日起 Gemini 4 Argon 離開 Google AI Studio，API 請求自動路由至 Gemini 4 Carbon 並按 Carbon 費率計價（同價、思考 token 較多）；彙整建議呼叫端檢視 thinking_level、max_output_tokens 與逾時設定。Google 12 月 14 日推出主動式 Gemini 代理晚報已刊；本班搜尋未見 Google 新增資本支出或 TPU 產能公告。Google 為 Oracle 季內 420 億美元新合約客戶之一，午報已刊。
+來源：<a href="https://jadid.dev/digests/ai-news-2026-12-15/">https://jadid.dev/digests/ai-news-2026-12-15/</a>
+
+Meta
+- Meta 被報導取得 NVIDIA 90 天付款期限，見重點摘要第 2 條；報導稱 Meta 規劃最高 1,000 億美元股權加債務融資，並有 MTIA 路線圖與最高 600 億美元 AMD 交易作為替代籌碼，上述金額為媒體報導、未經公司證實。模型定價面：Meta Muse Ember 1.1 免費期 12 月 15 日結束，付費費率為每百萬 token 輸入 0.07 美元、輸出 0.35 美元，無長提示附加費。Meta 為 Oracle 季內新合約客戶之一，午報已刊。
+來源：<a href="https://dealroom.co/news/other-tk6lo9-nvidia-gives-amazon-buy-now-pay-later-deal-on-chips/">https://dealroom.co/news/other-tk6lo9-nvidia-gives-amazon-buy-now-pay-later-deal-on-chips/</a>
+來源：<a href="https://jadid.dev/digests/ai-news-2026-12-15/">https://jadid.dev/digests/ai-news-2026-12-15/</a>
+
+AWS（Amazon）
+- Amazon 被報導取得 NVIDIA 最長 364 天付款期限，涉及數百億美元最先進 GPU，見重點摘要第 2 條；報導稱 Amazon 另有 800 億美元晶片擔保貸款額度，並以 Trainium 與 Cerebras 合作作為議價籌碼，金額為媒體報導、未經公司證實。AWS Comanche Peak 核電直供 1,200MW 獲批晚報已刊；本班搜尋未見 AWS 新增資本支出公告。
+來源：<a href="https://dealroom.co/news/other-tk6lo9-nvidia-gives-amazon-buy-now-pay-later-deal-on-chips/">https://dealroom.co/news/other-tk6lo9-nvidia-gives-amazon-buy-now-pay-later-deal-on-chips/</a>
+
+NVIDIA
+- 中國出貨暫停與 Amazon／Meta 付款期限見重點摘要第 1、2 條。股價 12 月 14 日跌 3.07% 至 123.62 美元，市值跌破 3 兆美元；近一個月跌約 24%。NVIDIA 最新一季資料中心營收 1,076 億美元年增 110%、總營收 1,158 億美元，第四季營收指引約 1,300 億美元且未假設中國資料中心運算營收；Vera Rubin NVL72 已出貨至 CoreWeave、Google Cloud、Microsoft Azure、Oracle Cloud 與 Nebius。擔保曝險最高 1,180 億美元晚報已刊。
+來源：<a href="https://unillog.com/newsroom/ai-chip-selloff-financing-test/">https://unillog.com/newsroom/ai-chip-selloff-financing-test/</a>
+來源：<a href="https://www.techbulletin.io/insights/amd-vs-nvidia">https://www.techbulletin.io/insights/amd-vs-nvidia</a>
+
+AMD
+- Bank of America 12 月 14 日將 AMD 目標價由 700 美元下修至 550 美元、維持買進評級；AMD 股價同日跌 2.80% 至 408.50 美元，年初至今仍漲約 91%。AMD 最新一季資料中心營收 85 億美元年增 97%、總營收 134 億美元，第四季營收指引約 170 億美元；Helios 機櫃系統已在 Anthropic、Meta、Microsoft、OpenAI 與 Oracle Cloud 運行工作負載。2027 年營收成長逾 80% 展望晚報已刊。邊緣 AI 一句帶過：本班搜尋未見 Surface、Ryzen AI Max 或 Panther Lake 新增公告。
+來源：<a href="https://unillog.com/newsroom/ai-chip-selloff-financing-test/">https://unillog.com/newsroom/ai-chip-selloff-financing-test/</a>
+來源：<a href="https://www.techbulletin.io/insights/amd-vs-nvidia">https://www.techbulletin.io/insights/amd-vs-nvidia</a>
+
+Microsoft
+- 本班搜尋未見 Microsoft 新增資本支出或 Azure 產能公告。彙整報導稱 Intel 韓國執行長預期 AI 工作負載由訓練轉向推論將推升明年 CPU 需求，且 Verizon 商用站點正以 Intel Xeon 6（Granite Rapids，最高 72 核心）運行 vRAN 軟體；Intel 預期記憶體價格攀升下 2027 年 PC 市場雙位數下滑。Microsoft 未續租 GPU 叢集被 Oracle 以溢價轉售晚報已刊。
+來源：<a href="https://456xresearch.substack.com/p/oracle-capex-jumps-to-308b-as-oci">https://456xresearch.substack.com/p/oracle-capex-jumps-to-308b-as-oci</a>
+
+Marvell
+- 本班搜尋未見 Marvell 新增訂單或展望公告。彙整報導稱 Microsoft、聯發科、Cisco 與 Marvell 已確認與 Intel 的先進封裝合作，Intel 規劃在檳城擴產 27 億美元，並向韓國 NPU 設計公司推銷設計服務；Marvell 2028 財年營收展望上修至約 220 億美元午報已刊。
+來源：<a href="https://456xresearch.substack.com/p/oracle-capex-jumps-to-308b-as-oci">https://456xresearch.substack.com/p/oracle-capex-jumps-to-308b-as-oci</a>
+
+其他（neocloud、競爭代工、設備、記憶體與模型）
+- neocloud 與算力融資：本班搜尋未見 Lambda、CoreWeave、Nebius、Crusoe 新增募資或大型合約公告；CoreWeave 43 億美元投資級融資與其 8-K 條款前班已刊。Cloudflare 86 億美元 CPU 合約為本班最大的新增算力租賃型交易，見重點摘要第 3 條。
+- 記憶體：Omdia 估計 2026 年記憶體晶片營收將逾 1 兆美元，占全球半導體約 1.9 兆美元逾半；DDR5 與 DDR4 現貨價格連續第六週下跌，NAND 現貨價自 9 月累計跌約 40%，機構估計合約價 2027 年第一季開始下跌。Micron 12 月 17 日盤後公布 2027 財年第一季業績，指引營收約 615 億美元、調整後毛利率約 86.25%、調整後 EPS 約 38.15 美元；公司已就 2027 年絕大多數 HBM 供應達成協議且價格顯著上漲，HBM4 量產爬坡中，並與 NVIDIA 合作客製 HBM4E。
+來源：<a href="https://456xresearch.substack.com/p/oracle-capex-jumps-to-308b-as-oci">https://456xresearch.substack.com/p/oracle-capex-jumps-to-308b-as-oci</a>
+來源：<a href="https://www.zacks.com/stock/news/3045383/microns-q1-results-can-dram-nand-hbm-sustain-the-growth-momentum">https://www.zacks.com/stock/news/3045383/microns-q1-results-can-dram-nand-hbm-sustain-the-growth-momentum</a>
+- 競爭代工與設備：Samsung Securities 報告被引述稱 Samsung Electronics 為 Samsung Foundry 第二代 2 奈米 SF2P 設計服務候選，路線圖指向 2028 年第四季；Intel Foundry 客戶考慮入股、Tesla Terafab 備援製造談判晚報已刊。ASML High-NA EUV 18 奈米間距曲線金屬成果前班已刊，本班搜尋未見 ASML 新增機型或導入時程公告。
+來源：<a href="https://456xresearch.substack.com/p/oracle-capex-jumps-to-308b-as-oci">https://456xresearch.substack.com/p/oracle-capex-jumps-to-308b-as-oci</a>
+- 光互連與記憶體互連新創：本班搜尋未見 Volantis、Ayar Labs 新增公告；Ayar Labs 與聯發科在台積電 COUPE 平台的光引擎 tape-out 前班已刊。
+- 旗艦模型與推論定價：一句帶過——Gemini 4 Argon 自動路由至 Carbon、Meta Ember 1.1 開始收費（輸入 0.07／輸出 0.35 美元每百萬 token）見 Google、Meta 段；本班搜尋未見 OpenAI、Anthropic 新增 API 定價調整。
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+三、產業觀察與分析
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+（本段為分析觀點，與上方事實段分開。）
+
+本班三條新聞指向同一個轉折：晶片供應商的競爭工具正從價格與產能，擴展到信用條款。NVIDIA 對 Amazon 給予最長一年、對 Meta 90 天的付款期限，若報導屬實，意味著其營收認列與現金回收之間的時間差正在拉長，應收帳款天數由 51 天升至 64 天是可追蹤的量化指標；這與晚報的租賃擔保曝險是同一枚硬幣的兩面——供應商以資產負債表承接客戶的融資需求。對台積電的含義是間接的：終端客戶的付款能力被供應商信用墊高，晶圓訂單的能見度短期受惠，但若信用條款收緊，下修會先出現在應收帳款與擔保額度，而非出貨量。
+
+NVIDIA 暫停中國合規晶片出貨則是另一方向的收緊。合規產品本是出口管制下保留的合法市場，主動暫停顯示政治與合規風險的定價已高於該市場的營收價值——中國與香港客戶單季營收 110.5 億美元並非小數。加上 BSPDN 管制把管制對象從晶片下沉到 EDA 軟體與製程配方，管制的槓桿點正從「賣什麼」轉向「用什麼工具設計與製造」；對先進封裝與背後供電路線的客戶而言，授權不確定性將成為 tape-out 時程的變數，而非單純的出貨變數。
+
+Cloudflare 的 79 億美元 CPU 合約是本班最值得注意的需求結構訊號。代理型工作負載需要大量 CPU 做工具呼叫、瀏覽與協調，GPU 之外的運算瓶頸開始以七年期、單一租戶、附延遲交付罰則的合約形式被鎖定，且由網路邊緣業者而非超大規模雲端業者承接，資本支出強度（23 億美元支撐 86 億美元合約）遠低於 GPU 資料中心。這與 Intel 稱推論轉向推升 CPU 需求的方向一致，伺服器 CPU 與邊緣運算的份額可能在 2027 年成為資本支出的第二戰場。
+
+Oracle 盤後走勢說明市場的定價函數已改變：營收與 OCI 成長大幅超預期只換來盤後漲幅收斂，1,350 億美元借款加 378 億美元租賃負債、單季自由現金流負 244 億美元成為主導變數。管理層以預付款、客戶自備硬體與供應商融資遞延 1,100 億美元的結構，本質上是把擴張的現金需求分散到合約對手方；其可持續性取決於客戶信用與供應商融資額度，而非訂單簿本身。Micron 12 月 17 日業績將是下一個驗證點：615 億美元營收指引與 86% 毛利率若達標，記憶體短缺敘事延續；DDR 現貨連跌六週則提示消費端記憶體已先轉弱，AI 與非 AI 記憶體的分化值得分開追蹤。
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+四、值得關注
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+- 12 月 15 日：Anthropic 首批鎖定期屆滿（最高 3.03 億股）；Gemini 4 Argon 自動路由至 Carbon；Meta Ember 1.1 開始收費；BSPDN 出口管制生效。
+- 12 月 17 日：Micron 2027 財年第一季業績（盤後），對照指引營收約 615 億美元、毛利率約 86.25%；同日上午 9 時（美東）參議院銀行委員會聽證會，商務部長 Lutnick 作證出口管制。
+- 12 月 21 日：Anthropic 納入 Nasdaq-100、CoreWeave 等五家剔除，開盤前生效。
+- 2027 年 1 月 1 日：台積電調整後晶圓價格表預計生效。1 月 8 日台積電公布 12 月營收，1 月 14 日第四季業績發表會；同日 BSPDN 保留條款到期。
+- 2027 年第一季：Nscale Monarch 園區融資結案與復工時點；超大規模業者公布 2027 年資本支出指引；RTX Pro 5500 原訂商業交付時程是否恢復，為 NVIDIA 中國策略的觀察點。</div>
+</section>
 <section class="edition" id="2026-12-14-evening">
 <h2>2026-12-14（晚報）</h2>
 <div class="body">2026-12-14（晚報）
