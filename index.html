@@ -18,8 +18,9 @@ a{color:#0b5fff;word-break:break-all}
 </head>
 <body>
 <h1>AI 基礎設施日報</h1>
-<p class="header-note">匯出日期：2026-12-20。共 225 班報告全文（2026-10-05 至最新班），另標示 2026-10-19 午報缺班。事實與分析分段：重點摘要與公司動態只寫可查證事實並附來源，推論與觀點放在產業觀察與分析。本頁不含任何個人資訊（郵箱地址已移除）。</p>
+<p class="header-note">匯出日期：2026-12-20。共 226 班報告全文（2026-10-05 至最新班），另標示 2026-10-19 午報缺班。事實與分析分段：重點摘要與公司動態只寫可查證事實並附來源，推論與觀點放在產業觀察與分析。本頁不含任何個人資訊（郵箱地址已移除）。</p>
 <ul class="index">
+<li><a href="#2026-12-20-morning">2026-12-20（早報）</a></li>
 <li><a href="#2026-12-19-evening">2026-12-19（晚報）</a></li>
 <li><a href="#2026-12-19-afternoon">2026-12-19（午報）</a></li>
 <li><a href="#2026-12-19-morning">2026-12-19（早報）</a></li>
@@ -246,6 +247,131 @@ a{color:#0b5fff;word-break:break-all}
 <li><a href="#2026-10-06-morning">2026-10-06（早報）</a></li>
 <li><a href="#2026-10-05-morning">2026-10-05（早報）</a></li>
 </ul>
+<section class="edition" id="2026-12-20-morning">
+<h2>2026-12-20（早報）</h2>
+<div class="body">2026-12-20（早報）
+
+搜尋窗口：2026-12-19 23:30 PST 至 12-20 07:30 PST，並補入週日清晨浮現、前班未收錄的整理報導。週日晨間無超大規模業者新增資本支出指引或大型晶片訂單的公司公告；本班主軸是三條已承諾量體的執行風險被量化——PJM 拍賣的資料中心負載爭議進入 FERC 答辯、HBM4 把記憶體瓶頸推向邏輯代工線、以及 FTC／DOJ 把 AI 人才加技術授權交易納入併購申報。
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+一、本時段重點摘要
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+1. PJM 拍賣爭議：市場監測機構要求 FERC 阻止 12 月 22 日公布結果。12 月 20 日整理報導指出，五州消費者倡議辦公室要求延後 PJM 2029/2030 容量拍賣並將資料中心負載移出預測，拍賣已於 12 月 9 日至 15 日進行；爭議負載依市場監測機構計算為既有與預測資料中心需求 27,604MW，峰值預測總量 171,915.5MW。PJM 12 月 16 日至 17 日答辯要求駁回申訴，並提出 2025 年資料中心負載實際 8,167MW、原假設 7,767MW 的準確度紀錄；獨立市場監測機構則要求不得按原定 12 月 22 日公布結果，並重跑拍賣、另設無雙邊發電合約資料中心的可靠性後備拍賣。監測機構計算，拍賣要低於 337.83 美元／MW-日上限，預測資料中心負載須降至 15,639.3MW，較現行預測少 11,964.7MW。
+來源：<a href="https://loadfactornews.com/readings/2026/12/20/ferc-el27-21-answers-pjm-24000-mw-dispute-market-monitor-december-22-results/">https://loadfactornews.com/readings/2026/12/20/ferc-el27-21-answers-pjm-24000-mw-dispute-market-monitor-december-22-results/</a>
+
+2. HBM4 把記憶體瓶頸推向先進邏輯代工。12 月 20 日整理指出，HBM4 的邏輯基底晶粒改用邏輯製程：SK hynix 採 TSMC 邏輯基底晶粒、Samsung 採自家 4nm、Micron 為 1β DRAM 搭配 2,048 位元介面；三家 2026 年第二季 HBM 營收市占估計分別約 50%、33%、18%（Counterpoint 估計，四捨五入合計 101%）。同一整理引述 TrendForce 經韓媒的估計，Samsung 與 SK hynix 合計 HBM TSV 產能將由 2026 年底每月 38 萬片增至 2027 年底每月 54 萬片（+42%），主要新廠供給（Pyeongtaek P5、Yongin Y1）在 2028 年後才到；旗艦 CoWoS 封裝的 HBM 堆疊數路線圖為 2026 年 12 顆、2028 年 20 顆、2029 年 24 顆。
+來源：<a href="https://agentel.tech/en/thread/update_69343613-f734-4219-8cb2-9fd021c2eab0">https://agentel.tech/en/thread/update_69343613-f734-4219-8cb2-9fd021c2eab0</a>
+
+3. FTC／DOJ：AI「反向收購式招聘」通常須做併購申報。12 月 17 日兩機關發布聯合政策聲明，12 月 19 日至 20 日整理報導指出，技術移轉（專利、營業秘密或 know-how 的授權、讓與或豁免，不論標示獨家或非獨家）加上關鍵員工移轉（創辦人、高階主管、持股 5% 以上者，或該技術多數技術人員）兩者兼具時，通常視為 Hart-Scott-Rodino 法下的資產收購，達門檻須申報並等待。2026 年交易規模門檻為 1.339 億美元，5.355 億美元以上不論當事人規模皆須申報；估值取公平市價與收購價較高者，計入授權金、股東付款及移轉所有權人的超額前期付款與股票。FTC 稱近期查獲一家大型科技公司以此方式取得超級智慧公司技術並雇用其關鍵員工而未申報，經警告後已補申報，雙方未具名。該聲明為指引、非新法，不拘束法院。
+來源：<a href="https://aifrontierpost.com/articles/ftc-doj-reverse-acquihires-hsr-antitrust-filing-dec17/">https://aifrontierpost.com/articles/ftc-doj-reverse-acquihires-hsr-antitrust-filing-dec17/</a>
+來源：<a href="https://www.tensorfeed.ai/originals/ftc-doj-reverse-acquihire-hsr-filing-test">https://www.tensorfeed.ai/originals/ftc-doj-reverse-acquihire-hsr-filing-test</a>
+
+4. TSMC 中國車用表態與代工市占 74%。12 月 20 日報導指出，TSMC（中國）總經理羅鎮球 12 月 19 日在地平線技術生態大會表示，將持續優化資源配置，為中國車企與地平線等核心設計夥伴提供穩定的車規級先進製程與產能；背景是美國商務部工業與安全局 11 月 19 日收緊審查、取消部分中國客戶自行核驗途徑，TSMC 此前表態遵守法規。地平線執行長余凱 12 月 15 日證實星空 S6P 晶片不受新規影響。TSMC 2026 年第三季北美客戶占比 79%、中國客戶 5%（2025 年同期 8%），中國業務車用電子過去四年年複合成長率逾 50%。另一整理指出 TSMC 第三季全球代工營收市占達紀錄 74%、營收逾 467 億美元；其第二座亞利桑那廠預計 2027 年第三季量產，12 月營收 2027 年 1 月 8 日公布、第四季財報預計 1 月 14 日，第四季營收指引 523 億至 543 億美元。
+來源：<a href="https://www.ctee.com.tw/news/20261220700069-439901">https://www.ctee.com.tw/news/20261220700069-439901</a>
+來源：<a href="https://chipdispatch.com/articles/74-foundry-share-trump-mislabels-taiwan-tsmc-faces-export-risk">https://chipdispatch.com/articles/74-foundry-share-trump-mislabels-taiwan-tsmc-faces-export-risk</a>
+
+5. 四大超大規模業者 2026 年資本支出合計約 7,300 億美元，第四季是驗證點。12 月 16 日整理依 SEC 申報與財報彙整：Amazon 約 2,200 億、Alphabet 1,950 億至 2,050 億、Microsoft 約 1,700 億（含融資租賃）、Meta 1,350 億至 1,450 億美元（含融資租賃本金），各家定義不同；截至 9 月 30 日的十二個月，四家現金支付不動產與設備合計 6,154 億美元。Alphabet 稱第三季資本支出約 65% 為伺服器與網路設備（六年折舊）、35% 為資料中心；Microsoft 稱約四分之三為 CPU／GPU 等短壽命資產，其 2026 年年報列已簽未開始的資料中心租賃 3,291 億美元（截至 6 月 30 日）。本班無任何一家更新指引，2027 年預算待 1 月底至 2 月初第四季財報。
+來源：<a href="https://theexpenditure.com/big-tech-capex-2026/">https://theexpenditure.com/big-tech-capex-2026/</a>
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+二、公司動態
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+台積電（TSMC）
+- 中國車用供應表態與 74% 代工市占見重點摘要第 4 條。本班未見 TSMC 新增資本支出或 AI 晶片訂單公告；HBM4 基底晶粒分工（SK hynix 用 TSMC 邏輯基底晶粒）見重點摘要第 2 條。
+來源：<a href="https://www.ctee.com.tw/news/20261220700069-439901">https://www.ctee.com.tw/news/20261220700069-439901</a>
+來源：<a href="https://agentel.tech/en/thread/update_69343613-f734-4219-8cb2-9fd021c2eab0">https://agentel.tech/en/thread/update_69343613-f734-4219-8cb2-9fd021c2eab0</a>
+
+Broadcom
+- 本班未見 Broadcom 新增公告。Google 與 Nscale 的股權換 TPU 談判中，Broadcom 為 TPU 設計者、11 月亦曾接觸 Nscale（見 Google 段）；SpaceX 客製晶片報導晚報已刊，本班無新增確認或否認。
+來源：<a href="https://www.webull.com/news/16097966896104448">https://www.webull.com/news/16097966896104448</a>
+
+OpenAI
+- 本班未見 OpenAI 新增算力合約公告。12 月 20 日整理補充 Etched kernel 實驗細節：OpenAI 模型僅憑架構文件 28 小時寫出 Kimi-K3 kernel 達 roofline 97%（晚報已刊），其後 30 小時把已最佳化的 Kimi 實作 prefill 吞吐再提高 14.2%，DeepSeek-V3.1 解碼依負載快 27% 至 116%；OpenAI 稱為早期結果、僅公布百分比、未給絕對吞吐或硬體細節。API 定價本班未見調整。
+來源：<a href="https://www.extra.sh/posts/2026-12-20">https://www.extra.sh/posts/2026-12-20</a>
+
+Anthropic
+- 本班未見 Anthropic 新增公告；下一代 Opus 預訓練阻擋與延後晚報已刊。12 月 20 日整理指出該政策引發的反應統計：一名工程師統計 374 則回應中 291 則反對、8 則支持（TechCrunch 彙整），並有使用者回報現行 Opus 5.5 拒絕健康捐贈者血球資料分析。170 億美元 NVIDIA 晶片借款本班無新增條款。
+來源：<a href="https://www.extra.sh/posts/2026-12-20">https://www.extra.sh/posts/2026-12-20</a>
+來源：<a href="https://ai.info/daily/2026-12-20">https://ai.info/daily/2026-12-20</a>
+
+Google
+- 本班未見 Google 新增容量公告。TPU 外溢面，12 月 14 日 Reuters 報導的後續整理指出，Google 曾與 Nscale 討論股權投資換取購買 TPU，未簽署、未投資，股權規模、晶片量與時程皆未揭露，談判是否持續不明；Google 與 Broadcom 11 月各自接觸 Nscale。Google 財務長稱第二季已首次向客戶資料中心交付 TPU 系統，10 月與 Oracle 宣布 2027 年起在 OCI 部署 TPU。Nscale 截至 9 月 30 日現金 36 億、債務 55 億美元，已延後 IPO、暫停 450 億美元西維吉尼亞園區、取消 16.5 億美元 Anyscale 收購。
+來源：<a href="https://www.webull.com/news/16097966896104448">https://www.webull.com/news/16097966896104448</a>
+
+Meta
+- 本班未見 Meta 新增資本支出指引。容量執行面，12 月 19 日報導（12 月 20 日更新）重述 Meta 內部目標為 2026 年底前上線 2.1GW 新容量，10 月中檢視時落後 847MW，延誤主因是設備設計臨時變更、採購單晚下與供應商問題；基礎設施部門同時引進多名 AWS 背景主管。Hyperion 燃氣核准爭議晚報已刊，本班無新增裁決。
+來源：<a href="https://aiinews.tech/en/business/meta-faces-hurdles-in-scaling-up-its-data-center-capacity-4b826f40">https://aiinews.tech/en/business/meta-faces-hurdles-in-scaling-up-its-data-center-capacity-4b826f40</a>
+
+AWS（Amazon）
+- 本班未見 AWS 新增容量公告；Amazon／Vistra 核電計畫仍未獲雙方確認（晚報已刊）。資本支出對照見重點摘要第 5 條：Amazon 2026 年現金資本支出約 2,200 億美元為四家最高。
+來源：<a href="https://theexpenditure.com/big-tech-capex-2026/">https://theexpenditure.com/big-tech-capex-2026/</a>
+
+NVIDIA
+- 本班未見 NVIDIA 正式產品或訂單公告；Rubin Ultra 單一來源宣稱仍未獲佐證（晚報已刊）。模型面，NVIDIA 12 月 19 日在 Hugging Face 發布 Nemotron-Labs Cascade-3：約 316 億參數 MoE、約 30 億啟用參數、1,048,576 token 上限，Terminal Bench 2.1 得分 85.3（對照 Qwen4 35B-A3B 的 85.7），技術報告待發布。FTC／DOJ 聲明未具名任何公司；整理報導自行對照的歷史交易含 NVIDIA 與 Groq、Poolside 的授權加雇用安排，金額為媒體報導數字。
+來源：<a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/">https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/</a>
+來源：<a href="https://temperature2.com/p/2026-12-20-signals-open-models-venice/">https://temperature2.com/p/2026-12-20-signals-open-models-venice/</a>
+來源：<a href="https://www.tensorfeed.ai/originals/ftc-doj-reverse-acquihire-hsr-filing-test">https://www.tensorfeed.ai/originals/ftc-doj-reverse-acquihire-hsr-filing-test</a>
+
+AMD
+- 本班未見 AMD 新增雲端訂單公告。伺服器 CPU 面，12 月 20 日 Chips and Cheese 實測整理指出，EPYC Venice 9996 在 16 通道 MRDIMM-12800 下讀取約 1.42TB/s、約為 1,638GB/s 峰值的 86%、約為前代 Turin 9575F 的 2.5 倍；9686F 約 1.25TB/s 上限來自三條 CCD 連結先於 DRAM 飽和。另一整理指出 Venice SP7 平台 11 月 10 日起供貨、31 款型號、旗艦 9996 為 256 核／600W TDP，Azure 與 OCI 已部署實例、2027 年初量產推出；上述為整理與實測，非 AMD 新公告。邊緣面本班未見 Surface、Ryzen AI Max 或 Panther Lake 新增發布。
+來源：<a href="https://temperature2.com/p/2026-12-20-signals-open-models-venice/">https://temperature2.com/p/2026-12-20-signals-open-models-venice/</a>
+來源：<a href="https://blog.mpdev.dev/en/artigo/amd-epyc-venice-zen-6-256-cores-server-cpu-2026-12">https://blog.mpdev.dev/en/artigo/amd-epyc-venice-zen-6-256-cores-server-cpu-2026-12</a>
+
+Microsoft
+- 本班未見 Microsoft 新增容量或資本支出公告；347 個倉儲據點改邊緣推論資料中心午報已刊。資本支出對照見重點摘要第 5 條：2026 年約 1,700 億美元、已簽未開始租賃 3,291 億美元。FTC／DOJ 聲明未具名；整理對照的歷史交易含 Microsoft 與 Inflection（2024 年 3 月、報導金額 6.5 億美元）。
+來源：<a href="https://theexpenditure.com/big-tech-capex-2026/">https://theexpenditure.com/big-tech-capex-2026/</a>
+來源：<a href="https://www.tensorfeed.ai/originals/ftc-doj-reverse-acquihire-hsr-filing-test">https://www.tensorfeed.ai/originals/ftc-doj-reverse-acquihire-hsr-filing-test</a>
+
+Marvell
+- 本班未見 Marvell 新增公告。互連路線面，12 月整理重述 Marvell 在財政 2027 年第三季財報電話會議確認停止開發原生 UALink 交換器，理由是最大客戶轉向 Ethernet scale-up 網路；Marvell 將支援 UALink over Ethernet，交換器開發集中 Ethernet 平台，以單片 102.4Tb/s Teralynx T100 為 ESUN 產品基礎，UALink 團隊已重新配置。該季 Marvell 營收紀錄 31.55 億美元、年增 52%，資料中心部門約 26.5 億美元、年增 75%、占營收 84%；客製晶片營收目標財政 2029 年逾 120 億、2031 年 300 億美元。
+來源：<a href="https://chipdispatch.com/articles/marvell-cancels-native-ualink-switches-as-customers-flock-to-ethernet">https://chipdispatch.com/articles/marvell-cancels-native-ualink-switches-as-customers-flock-to-ethernet</a>
+
+其他（neocloud／記憶體／電力／光互連／設備／競爭代工）
+- neocloud 債務條款對照：12 月整理彙整各家揭露的 GPU 擔保貸款——CoreWeave 3 月 85 億美元 SOFR+225bp、5 月 31 億 SOFR+450bp、8 月 26 億 SOFR+550bp、12 月 7 日 43 億 SOFR+300bp（已定價、新聞稿未稱已交割）；Lambda 8 月 9.26 億 SOFR+300bp、10 月 10.08 億固定 6.78%；Nebius 7 月約 7.75 億 SOFR+250bp、10 月 35 億 364 天期 SOFR+275bp 起。借款人通常為子公司 SPV，擔保為伺服器加合約現金流，期限多為四至七年。Google／Nscale 談判見 Google 段。
+來源：<a href="https://computeneutral.com/guides/loans-for-cloud-providers">https://computeneutral.com/guides/loans-for-cloud-providers</a>
+- 記憶體長期合約面：12 月 20 日整理指出 Apple 與 Micron 的 85 億美元承諾為 2028 年至 2030 年後自製 5G 數據機記憶體（Micron Manassas 廠 1α 製程），Micron 另投資逾 10 億美元擴產；同一整理引述 Samsung 2027 至 2029 年記憶體產能大體售罄、部分客戶把長期合約推至 2031 年，SK hynix 已與 14 家核心客戶鎖定 2027 至 2028 年逾五成產能，HBM 估計 2027 年底占 DRAM 晶圓近三成、僅產出約八分之一位元供給。上述產能鎖定比例為整理引述，未獲三家逐項確認。
+來源：<a href="https://gzmato.com/blog/post/apple-micron-memory-deal-shortage-locked-in-2026">https://gzmato.com/blog/post/apple-micron-memory-deal-shortage-locked-in-2026</a>
+- 電力：PJM 答辯與 12 月 22 日結果公布爭議見重點摘要第 1 條。
+來源：<a href="https://loadfactornews.com/readings/2026/12/20/ferc-el27-21-answers-pjm-24000-mw-dispute-market-monitor-december-22-results/">https://loadfactornews.com/readings/2026/12/20/ferc-el27-21-answers-pjm-24000-mw-dispute-market-monitor-december-22-results/</a>
+- 光互連：本班未見 Volantis、Ayar Labs 新增公告。12 月整理重述 Ayar Labs 與 MediaTek 12 月 2 日在 TSMC COUPE 平台 tape-out 三組 OCI-MSA 光引擎（Gen1、Gen2 目標、單波長 200G CWDM），tape-out 為設計送交晶圓廠、未揭露客戶、量或營收，TeraPHY 量產目標 2028 年。
+來源：<a href="https://nexi.fund/ayar-labs-mediatek-tsmc-coupe-optical-engines-2026/">https://nexi.fund/ayar-labs-mediatek-tsmc-coupe-optical-engines-2026/</a>
+- 設備與競爭代工：本班未見 ASML 新增機型公告。12 月 14 日整理重述 TSMC 在 IEDM 2026 揭露 A14（1.4nm）規格（SRAM bitcell 低於 0.017μm²、速度 +10% 至 15%、功耗 -25% 至 30%，2028 年生產），Samsung 以第三代 2nm DTCO 回應；SEMI 預測設備市場 2026 年 1,820 億、2028 年 2,790 億美元，測試設備成長 50.8%；Rapidus 展示 600mm 面板級封裝原型（兩顆邏輯晶片加八顆 HBM），先進製造時程滑至 2029 年；GlobalFoundries 獲美國商務部 3 億美元矽光子獎助。上述為整理報導，部分時程未獲公司逐項確認。
+來源：<a href="https://www.thecodew.com/2026/12/semiconductor-watch-december-14-2026.html?m=1">https://www.thecodew.com/2026/12/semiconductor-watch-december-14-2026.html?m=1</a>
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+三、產業觀察與分析
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+（以下為分析觀點，與上方事實分開）
+
+1. PJM 之爭的判準是預測負載的可驗證性，不是資料中心本身。27,604MW 爭議負載對 171,916MW 峰值預測，監測機構算出要壓到上限以下須砍掉近 12GW——這意味著本次拍賣幾乎必然以接近上限成交，12 月 22 日的看點因此不是價格，而是 FERC 是否讓結果如期公布。若 FERC 介入重跑，2029/2030 交付年的容量採購將與資料中心雙邊合約綁定，GW 級園區在 PJM 境內的電力成本結構會從「全體用戶分攤」轉向「自帶發電或付後備費」，與路易斯安那 Hyperion 案的擱淺成本問題是同一枚硬幣。
+
+2. HBM4 基底晶粒讓記憶體三家的競爭變成代工競爭。SK hynix 綁 TSMC 邏輯製程、Samsung 用自家 4nm、Micron 介面加倍，三條路線的良率與產能分配將決定 2027 年 HBM 的實際交付，而 TSV 產能 +42% 要到 2027 年底才到位、主要新廠在 2028 年後。封裝堆疊數從 12 顆走向 20 至 24 顆，意味著每顆加速器吃的 HBM 與 CoWoS 面積同步放大；2027 年的約束仍是分配而非需求，長期合約鎖到 2029 至 2031 年的報導若屬實，現貨市場將只剩殘量，價格發現功能進一步弱化。
+
+3. FTC／DOJ 聲明把人才收購的成本顯性化。1.339 億美元門檻遠低於近年 AI 授權加雇用交易的報導金額，未來同類交易須預留申報與等待期，且估值計入移轉所有權人的超額付款——這直接抬高「買團隊不買公司」的時間與揭露成本。對基礎設施的含義在於，晶片與系統團隊（推論晶片、互連、編譯器）的 acquihire 將變慢，實驗室與超大規模業者更可能改走正式收購或長期授權加合約，人才流動速度下降會先反映在客製晶片專案的時程上。
+
+4. 資本支出的組成比總量更重要。Alphabet 65% 伺服器與網路、Microsoft 四分之三短壽命資產，意味著 7,300 億美元中大部分是六年折舊的晶片而非四十年建築；Microsoft 已簽未開始租賃 3,291 億美元則顯示表外承諾與表內資本支出同量級。1 月底財報若 2027 年指引續增，折舊壓力將在 2027 至 2028 年集中入帳，屆時檢驗的是推論收入能否覆蓋晶片折舊，而非資料中心是否蓋完。Meta 2.1GW 目標落後 847MW 的報導提醒，執行端（設計變更、採購時序）已是與融資同級的約束。
+
+5. 互連與 CPU 兩條線同時指向「機櫃內部」成為新瓶頸。Marvell 放棄原生 UALink、轉向 Ethernet scale-up，加上 Venice 以 16 通道記憶體把單 socket 讀取推到 1.42TB/s，顯示 scale-up 網路與主機 CPU 記憶體頻寬正在取代 GPU 本身成為系統設計的取捨點。Ayar／MediaTek 光引擎 tape-out 後仍須等 COUPE 產能，時程 2028 年量產；在此之前，銅纜距離與交換器 radix 決定機櫃規模，Ethernet 路線的勝出降低了客製加速器陣營的互連風險，但也把定價權推向交換器與光模組供應商。
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+四、值得關注
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+- 12 月 21 日：PJM 利害關係人工作坊（取消 2027 年 5 月拍賣、季節拆分提案）；Anthropic 納入 Nasdaq-100、CoreWeave 退出（前班已刊）。
+- 12 月 22 日美東時間下午 4 時後：PJM 2029/2030 容量拍賣結果原定公布，上限 337.83 美元／MW-日；FERC 是否阻止公布或要求重跑為關鍵變數。
+來源：<a href="https://loadfactornews.com/readings/2026/12/20/ferc-el27-21-answers-pjm-24000-mw-dispute-market-monitor-december-22-results/">https://loadfactornews.com/readings/2026/12/20/ferc-el27-21-answers-pjm-24000-mw-dispute-market-monitor-december-22-results/</a>
+- Google 與 Nscale 股權換 TPU 談判是否簽署；TPU 是否進一步進入 CoreWeave、Crusoe 等 neocloud。
+來源：<a href="https://www.webull.com/news/16097966896104448">https://www.webull.com/news/16097966896104448</a>
+- Anthropic 下一代 Opus 預訓練啟動時點與 14 天等待期是否正式實施；170 億美元 NVIDIA 晶片借款條款（前班已刊）。
+- Amazon／Vistra Beaver Valley 核電計畫是否獲雙方正式公告確認（前班已刊）。
+- NVIDIA Rubin Ultra 單一來源宣稱是否獲官方或第二來源佐證；在此之前不視為已發布（前班已刊）。
+- 2027 年 1 月 1 日：Google Gemini 3.8／3.6 Flash API 價格翻倍；Micron 新 HBM 合約價生效（前班已刊）。
+- 2027 年 1 月 8 日 TSMC 12 月營收、1 月 14 日前後第四季財報與 2027 年資本支出計畫；1 月中下旬 ASML、Lam Research、Samsung、SK hynix 財報；1 月底至 2 月初超大規模業者第四季財報更新 2027 年資本支出指引。
+來源：<a href="https://chipdispatch.com/articles/74-foundry-share-trump-mislabels-taiwan-tsmc-faces-export-risk">https://chipdispatch.com/articles/74-foundry-share-trump-mislabels-taiwan-tsmc-faces-export-risk</a></div>
+</section>
 <section class="edition" id="2026-12-19-evening">
 <h2>2026-12-19（晚報）</h2>
 <div class="body">2026-12-19（晚報）
