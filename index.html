@@ -18,8 +18,9 @@ a{color:#0b5fff;word-break:break-all}
 </head>
 <body>
 <h1>AI 基礎設施日報</h1>
-<p class="header-note">匯出日期：2026-12-31。共 261 班報告全文（2026-10-05 至最新班），另標示 2026-10-19 午報缺班。事實與分析分段：重點摘要與公司動態只寫可查證事實並附來源，推論與觀點放在產業觀察與分析。本頁不含任何個人資訊（郵箱地址已移除）。</p>
+<p class="header-note">匯出日期：2027-01-01。共 262 班報告全文（2026-10-05 至最新班），另標示 2026-10-19 午報缺班。事實與分析分段：重點摘要與公司動態只寫可查證事實並附來源，推論與觀點放在產業觀察與分析。本頁不含任何個人資訊（郵箱地址已移除）。</p>
 <ul class="index">
+<li><a href="#2027-01-01-morning">2027-01-01（早報）</a></li>
 <li><a href="#2026-12-31-evening">2026-12-31（晚報）</a></li>
 <li><a href="#2026-12-31-afternoon">2026-12-31（午報）</a></li>
 <li><a href="#2026-12-31-morning">2026-12-31（早報）</a></li>
@@ -282,6 +283,112 @@ a{color:#0b5fff;word-break:break-all}
 <li><a href="#2026-10-06-morning">2026-10-06（早報）</a></li>
 <li><a href="#2026-10-05-morning">2026-10-05（早報）</a></li>
 </ul>
+<section class="edition" id="2027-01-01-morning">
+<h2>2027-01-01（早報）</h2>
+<div class="body">2027-01-01（早報）
+
+【AI 基礎設施新聞分析】2027-01-01（早報）
+
+搜尋窗口：2026-12-31 23:30 PST 至 2027-01-01 07:30 PST，涵蓋美國跨年夜與亞洲 1 月 1 日白天。美國市場 1 月 1 日休市，本時段主線是「新年第一天生效的價格與管制」：美國《出口管制現代化法》1 月 1 日生效、三星與 SK hynix 中國廠年度許可到期未見續發；Google Gemini Flash API 介紹價結束、價格翻倍同日生效；AWS 已公告 1 月 7 日起 B200 預留價格上調 10%。硬體面，Broadcom 次世代 XPU 封裝功耗逾 3,000W 的散熱方案曝光；中國移動開啟 11,000 張阿里平頭哥 PPU 的 AI 伺服器資格預審。本班未見旗艦模型新增發布。
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+一、本時段重點摘要
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+1. 美國《出口管制現代化法》1 月 1 日生效，北京警告反制。路透 1 月 1 日報導，該法若總統川普不否決（他已表示不簽署亦不否決），將於 1 月 1 日成為法律；國會 12 月一致通過。法案要求企業追蹤晶片以防走私，並收緊盟國對中國出口晶片製造設備的限制；路透指出影響將及於 AMD、Broadcom、ASML 等公司的銷售。北京已警告將採取反制措施，並稱該法將擾亂台灣半導體供應鏈。
+來源：<a href="https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/">https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/</a>
+
+2. 三星與 SK hynix 中國廠年度許可到期，1 月 1 日起受管制設備改逐案審批。三星西安 NAND 廠與 SK hynix 無錫 DRAM 廠、大連 NAND 廠的美國設備年度許可於美國時間 12 月 31 日到期，截至 1 月 1 日未見公開確認的 2027 年續發；韓國產業報導指出兩家公司仍在與美國商務部工業與安全局（BIS）討論明年設備計畫。既有產線可繼續運轉、業界預期無立即停產，但每一批受管制美國設備與零件可能須逐案申請許可，直至華盛頓核發新條款。報導估計三廠產量占比：三星西安約占其 NAND 產量 40%、SK hynix 無錫約占其 DRAM 30–35%、大連約占其 NAND 40–45%（各來源估計不一）。許可未被宣布駁回，狀態為未續發、協商中。
+來源：<a href="https://mvoxnews.com/2027/01/01/samsung-sk-hynix-china-chip-permits-expire/">https://mvoxnews.com/2027/01/01/samsung-sk-hynix-china-chip-permits-expire/</a>
+
+3. Google Gemini Flash API 價格 1 月 1 日翻倍，介紹價結束。Gemini 3.8 Flash 與 3.6 Flash 付費 API 標準層價格自 1 月 1 日起由每百萬 token 輸入 0.75 美元、輸出 3.75 美元，調升為輸入 1.50 美元、輸出 7.50 美元；快取讀取、快取儲存、Batch／Flex 與 Priority 各層級同步翻倍。Google Cloud 定價頁將此前價格標示為至 2026 年 12 月 31 日止的介紹價，1 月 1 日起適用標準價。另 Gemini 4 模型快取寫入自 1 月 12 日起收取基準輸入價 1.25 倍費用。以上為定價頁查證結果，非新模型發布。
+來源：<a href="https://wideedition.com/guides/gemini-flash-price-increase/">https://wideedition.com/guides/gemini-flash-price-increase/</a>
+來源：<a href="https://vrowlab.com/en/posts/gemini-flash-2027-price-hike-migration-cost/">https://vrowlab.com/en/posts/gemini-flash-2027-price-hike-migration-cost/</a>
+
+4. AWS 公告 1 月 7 日起 B200 預留價格上調 10%，為第五次調升。AWS 官方定價頁公告，EC2 Capacity Blocks for ML 的 P6-B200 每加速器小時費率自 2027 年 1 月 7 日起為 15.629 美元，適用除亞太（孟買）與亞太（海得拉巴）外的所有可用區域；現行費率為 14.208 美元，調幅約 10%。其他 Capacity Blocks 價格、On-Demand 與 Savings Plans 費率不變。AWS 表示 Capacity Blocks 預留價格依供需每月更新，公告未說明本次調升原因。彙整指出這是 B200 Capacity Blocks 自 2025 年 5 月以來第五次調升。
+來源：<a href="https://aws.amazon.com/ec2/capacityblocks/pricing/">https://aws.amazon.com/ec2/capacityblocks/pricing/</a>
+來源：<a href="https://tech-insider.org/aws-b200-price-increase-capacity-blocks-15-629-jan-7-10-percent/">https://tech-insider.org/aws-b200-price-increase-capacity-blocks-15-629-jan-7-10-percent/</a>
+
+5. Broadcom 次世代 XPU 封裝功耗逾 3,000W，客製液冷冷板方案曝光。Tom&#x27;s Hardware 1 月 1 日報導，Broadcom 與 Frore Systems 開發客製 LiquidJet 冷板，為其次世代 3.5D eXtreme Dimension System-in-Package（XDSiP）散熱，該 XPU 功耗逾 3,000W，運算晶粒熱點逾 400W/cm²、HBM 逾 100W/cm²。XDSiP 結合台積電 2.5D CoWoS-L 封裝與面對面混合銅鍵合堆疊，整合最高 6,000 mm² 堆疊矽與 12 組 HBM 堆疊。報導未具名該晶片客戶或量產時程；Frore 宣稱熱阻 0.0079°C/W 為廠商數字。
+來源：<a href="http://ai-news-tw.netlify.app/en/a/2027-01-01-broadcom-3000w-xpu-frore-cooling.html">http://ai-news-tw.netlify.app/en/a/2027-01-01-broadcom-3000w-xpu-frore-cooling.html</a>
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+二、公司動態
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+台積電（TSMC）
+- 本班未見公司新增公告；先進製程漲價 5–10% 報導為前幾班已報事項，本班無公司證實更新。1 月 1 日彙整引述台積電 2025 年底資產分布：非流動資產 80% 位於台灣、美國占 13.9%；亞利桑那累計承諾維持 2,650 億美元，第二座亞利桑那廠預計 2027 年第三季量產。第四季法說定於 1 月 14 日，彙整指出第一季毛利率指引至少 65% 將是營運強度訊號。以上為彙整轉述與分析師預期。
+來源：<a href="https://diesignal.com/articles/80-of-tsmc-s-noncurrent-assets-sit-in-taiwan-as-trump-warns-on-chip-law">https://diesignal.com/articles/80-of-tsmc-s-noncurrent-assets-sit-in-taiwan-as-trump-warns-on-chip-law</a>
+
+Broadcom
+- 次世代 XPU 逾 3,000W 封裝與 Frore 液冷方案見重點摘要第 5 條，客戶與量產時程未具名。《出口管制現代化法》生效對 Broadcom 銷售的潛在影響為路透報導所述，見第 1 條。本班未見新增客製 ASIC 合約或融資公告。
+
+OpenAI
+- 本班未見新增旗艦模型發布、API 調價或算力合約公告。彙整提及 OpenAI tts-1 系列 1 月 6 日關閉、GPT-4o／4.1 系列 1 月 14 日退役，為 API 遷移時程（彙整轉述）。Jalapeño 推論晶片融資結構仍無三方聯合證實。
+來源：<a href="https://aibriefing.dev/2027-01-01/">https://aibriefing.dev/2027-01-01/</a>
+
+Anthropic
+- 本班未見新增模型發布或 API 調價公告。股價與解禁時程：Anthropic 12 月 31 日收盤 144.70 美元、單日跌 5.65%；依公開說明書，1 月 5 日最多 3.03 億股解禁（A 類 1.74 億股、N 類 1.29 億股），其後 1 月 19 日與 2 月 2 日各最多 3.53 億股。解禁為可售上限、非實際賣出預測。執行長 Dario Amodei 表示 1 月將調派更多研究人員投入安全工作，即使放慢模型開發。
+來源：<a href="https://financefeeds.com/anthropic-ant-stock-145-friday-303m-share-lock-up-ends-tuesday-bull-157-bear-138/">https://financefeeds.com/anthropic-ant-stock-145-friday-303m-share-lock-up-ends-tuesday-bull-157-bear-138/</a>
+
+Google
+- Gemini Flash API 價格翻倍與 1 月 12 日 Gemini 4 快取寫入收費見重點摘要第 3 條。TPU 產量追平 NVIDIA 與 Meta 租賃 Crux AI 容量為前幾班已報的 Reuters 12 月 29 日報導，本班無公司證實或條款更新。
+
+Meta
+- 本班未見新增資料中心、晶片租賃或模型公告；Crux AI TPU 租賃傳聞狀態同上，無新增證實。
+
+AWS（Amazon）
+- B200 Capacity Blocks 1 月 7 日調價見重點摘要第 4 條；On-Demand 與 Savings Plans 不變。本班未見新增 Trainium 或資料中心公告。
+
+NVIDIA
+- 本班未見新增官方產品或供應鏈公告；三星電機 FC-BGA 基板投資傳聞本班無公司證實更新。AWS B200 預留調價見重點摘要第 4 條。
+
+AMD
+- 本班未見新增 AI 加速器硬體公告。CES 2027 媒體日 1 月 4–5 日，AMD 記者會 1 月 5 日太平洋時間 10:00，由 Jack Huynh 主持，涵蓋 PC、遊戲、實體 AI、資料中心與汽車；AMD 未公布將發表晶片。邊緣 AI 一句帶過：本班未見 Surface、Ryzen AI Max 或 Panther Lake 新增公告，CES 預覽提及 Intel Nova Lake 與 AMD Medusa Point 傳聞，未經證實。
+來源：<a href="https://thethreshold.media/blog/ces-2027-schedule-keynote-times-how-to-watch">https://thethreshold.media/blog/ces-2027-schedule-keynote-times-how-to-watch</a>
+
+Microsoft
+- 本班未見新增 Azure 資料中心、客製晶片或模型定價公告。彙整重申 Maia 200 推論加速器自 2026 年 10 月起服務 Copilot 與 OpenAI 模型等生產工作負載、NVIDIA Rubin 機櫃同時進駐 Azure，為既有部署狀態的整理，非本班新增公告。
+來源：<a href="https://aibriefing.dev/2027-01-01/">https://aibriefing.dev/2027-01-01/</a>
+
+Marvell
+- 本班未見新增客製 ASIC、光互連或 DSP 公告。光互連與記憶體互連新創方面，本班未見 Volantis、Ayar Labs 新增募資或量產公告；Ayar Labs 與聯發科 12 月 2 日在台積電 COUPE 平台 tape-out 光引擎組合為最近一筆里程碑，本班無後續更新。
+
+其他（neocloud、競爭代工、設備、記憶體、中國市場）
+- Neocloud 與算力融資：本班未見 Lambda、CoreWeave、Nebius、Crusoe 新增募資、IPO 或大型合約公告；大型算力租賃／售後回租方面，本班未見新增晶片租賃或 SPV 交易公告。2027 年超大規模業者資本支出預估彙整（1 月 1 日狀態）：Morningstar 約 1.2 兆美元（年增約 30%）、TrendForce 全球前九大約 1.46 兆美元（年增約 55%）、摩根大通約 1.7 兆美元，各家統計公司範圍與租賃處理不同，公司尚未給出數字指引，1 月下旬至 2 月初財報為驗證點。以上為第三方預估彙整。
+來源：<a href="https://www.vlsi.kr/en/hyperscaler-capex-forecast-clash-2027-en/">https://www.vlsi.kr/en/hyperscaler-capex-forecast-clash-2027-en/</a>
+- 中國市場：中國移動開啟 2027–2028 年 AI 伺服器資格預審，擬採購 1,375 台搭載阿里平頭哥 PPU 1.5（真武 M890）加速卡的伺服器、合計 11,000 張卡（144GB 版 375 台／3,000 卡、96GB 版 1,000 台／8,000 卡，每台 8 卡），資金自籌，資格預審申請截止 1 月 11 日。此為資格預審、非最終合約授予，預算金額未公布。
+來源：<a href="https://chinaaiwire.com/news/china-mobile-alibaba-t-head-ai-chip-tender">https://chinaaiwire.com/news/china-mobile-alibaba-t-head-ai-chip-tender</a>
+- 記憶體：1 月 1 日彙整引述 TrendForce 預期，HBM 將占三星、SK hynix、Micron 三家 2027 年 DRAM 晶圓產出近 30%（2026 年約 23%）；Micron 表示 2027 年 HBM 供應已售罄、價格與數量已定；TrendForce 12 月 29 日預測 2027 年第一季傳統 DRAM 合約價季增 3–8%、NAND 跌 3–8%。中國廠許可到期見重點摘要第 2 條。
+來源：<a href="https://equatorpost.com/article/hbm-explained-ai-memory-30-percent-dram-wafers-2027">https://equatorpost.com/article/hbm-explained-ai-memory-30-percent-dram-wafers-2027</a>
+- 競爭代工與設備：本班未見 Samsung foundry、Intel、Rapidus、GlobalFoundries 新增客戶或產能公告，亦未見 ASML 次世代機型新增公告；《出口管制現代化法》對 ASML 銷售的潛在影響為路透報導所述，見重點摘要第 1 條。
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+三、產業觀察與分析
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+（以下為分析師觀點，與上方事實段落分開）
+
+- 1 月 1 日同日生效的三件事——出口管制法、中國廠許可轉逐案審批、Gemini API 翻倍——性質不同但指向同一方向：2026 年的寬鬆條件（介紹價、年度許可、未生效法案）在跨年夜同時收緊。對供應鏈而言，逐案審批的成本不在停產，而在維護零件的交期不確定性；三廠合計占兩家記憶體廠核心產量三至四成，任何審批延遲都會先反映在 NAND 與 DRAM 的現貨情緒，而非立即的產量數字。
+- Gemini Flash 翻倍與 AWS B200 預留價第五次調升放在一起看，推論端的價格訊號在 2027 年開年是向上而非向下：模型 API 的介紹價退場、GPU 預留價依供需上調，顯示業者判斷推論需求足以承接更高價格。這與晚報所報資本支出吃掉營運現金流 95.5% 的結構互為表裡——業者需要用更高的單位價格回收已承諾的算力投資，1 月 12 日 Gemini 4 快取寫入收費是下一個觀察點。
+- Broadcom XPU 逾 3,000W、單機櫃 72 顆即逾 216kW（僅加速器），把散熱從機房工程問題變成封裝設計問題：冷板須與 3.5D 封裝共同設計，意味散熱供應商進入晶片設計週期。這也使電力密度而非晶片數量成為資料中心規劃的約束，晚報 Xcel 4.4 GW 供電協議的規模須以此密度理解。
+- 中國移動 11,000 張平頭哥 PPU 資格預審的規模不大，但訊號在於採購對象的指定方式：國營電信商以單一國產晶片為標的開標、要求 CUDA 相容生態，顯示中國市場的替代路徑正從「可用」走向「指定採購」。在出口管制法生效的同一週，這類指定採購的後續批次規模值得追蹤。
+- 2027 年資本支出預估從 1.2 兆到 1.7 兆美元的落差，半數來自定義（公司範圍、租賃是否計入）而非真實分歧；財報季的判讀重點因此不是總額，而是各家指引的口徑與租賃占比。Anthropic 1 月 5 日解禁與 CES 媒體日同週，市場對 AI 實驗室估值的反應將與硬體公告交錯出現，須分開解讀。
+
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+四、值得關注
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+
+- 2027 年 1 月 1 日：美國市場休市；《出口管制現代化法》生效，北京反制措施與三星、SK hynix 中國廠許可是否補發為首要觀察點。
+- 2027 年 1 月 4 日：美股恢復交易；CES 2027 媒體日開始（1 月 4–5 日）。
+- 2027 年 1 月 5 日：AMD CES 記者會（太平洋時間 10:00）；Anthropic 最多 3.03 億股解禁；Sharon AI 投資人電話會議（美東 16:00）。
+- 2027 年 1 月 6–9 日：CES 2027 正式展期，邊緣 AI PC 與次世代處理器公告；OpenAI tts-1 系列 1 月 6 日關閉（彙整轉述）。
+- 2027 年 1 月 7 日：AWS P6-B200 Capacity Blocks 調價生效，每 GPU 小時 15.629 美元（孟買、海得拉巴除外）。
+- 2027 年 1 月 10 日：中國暫停稀土出口管制到期，是否延長為反制強度訊號。
+- 2027 年 1 月 11 日：中國移動平頭哥 PPU 伺服器資格預審申請截止。
+- 2027 年 1 月 12 日：Gemini 4 模型快取寫入開始收取基準輸入價 1.25 倍費用。
+- 2027 年 1 月 14 日：台積電第四季法說，驗證 2027 年資本支出、先進製程漲價與 CoWoS 配額；OpenAI GPT-4o／4.1 系列退役（彙整轉述）。
+- 2027 年 1 月下旬至 2 月初：Amazon、Microsoft、Alphabet、Meta 第四季財報與 2027 年資本支出正式指引；Anthropic 1 月 19 日與 2 月 2 日後續解禁；Nscale 為 Anthropic 興建專案的融資期限為 2 月。</div>
+</section>
 <section class="edition" id="2026-12-31-evening">
 <h2>2026-12-31（晚報）</h2>
 <div class="body">2026-12-31（晚報）
